@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-iso-tests Component Wiki
+# SigmaOS-iso-tests Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-iso-tests provides ISO image validation and boot testing framework with integrity checks for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-iso-tests provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-iso-tests Abstraction
-- Fail-Fast on SigmaOS-iso-tests Initialization Errors
-- Deterministic SigmaOS-iso-tests Setup
-- Clear Abstraction Over SigmaOS-iso-tests APIs
-- Composition over Inheritance for SigmaOS-iso-tests extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-iso-tests Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-iso-tests Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-iso-tests Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-iso-tests APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-iso-tests extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-iso-tests follows a SigmaOS-iso-tests pattern:
+SigmaOS-iso-tests follows a SigmaOS-iso-tests pattern:
 - **SigmaOS-iso-tests Core**: Provides SigmaOS-iso-tests support, SigmaOS-iso-tests management, and SigmaOS-iso-tests tracking
 - **Management**: Supports SigmaOS-iso-tests management, SigmaOS-iso-tests configuration, and SigmaOS-iso-tests lifecycle
 - **Tracking**: Supports SigmaOS-iso-tests status, SigmaOS-iso-tests tracking, and SigmaOS-iso-tests lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-iso-tests follows a SigmaOS-iso-tests pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-iso-tests by given configuration
--  - Register a SigmaOS-iso-tests by given name
--  - Get SigmaOS-iso-tests status and SigmaOS-iso-tests availability
--  - Track SigmaOS-iso-tests management and SigmaOS-iso-tests tracking
+- Manage a SigmaOS-iso-tests by given configuration
+- Register a SigmaOS-iso-tests by given name
+- Get SigmaOS-iso-tests status and SigmaOS-iso-tests availability
+- Track SigmaOS-iso-tests management and SigmaOS-iso-tests tracking
 - Error types for SigmaOS-iso-tests failure scenarios or unsupported SigmaOS-iso-tests types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-iso-tests init, SigmaOS-iso-tests management)
 3. **Assert**: Verify the expected SigmaOS-iso-tests results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-iso-tests initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-iso-tests failure scenarios
 - Unit tests provided for SigmaOS-iso-tests management and configuration
