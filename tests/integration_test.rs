@@ -8,7 +8,7 @@ fn test_iso_tester_creation() {
     let tester = IsoTester::new();
 
     // Act
-    let result = tester.test_iso(&vec![0u8; 100]);
+    let result = tester.test_iso(&[0u8; 100]);
 
     // Assert
     assert!(!result.valid);

@@ -64,7 +64,9 @@ pub struct IsoTester {
 
 impl IsoTester {
     pub fn new() -> Self {
-        Self { min_size_bytes: 1024 * 1024 } // 1 MB minimum
+        Self {
+            min_size_bytes: 1024 * 1024,
+        } // 1 MB minimum
     }
 
     pub fn with_min_size(mut self, bytes: u64) -> Self {
@@ -98,7 +100,8 @@ impl IsoTester {
     pub fn compute_checksum(&self, data: &[u8]) -> String {
         // Simple FNV-1a hash for demo purposes
         let mut hash: u64 = 0xcbf29ce484222325;
-        for &byte in data.iter().take(4096) { // First 4KB only for speed
+        for &byte in data.iter().take(4096) {
+            // First 4KB only for speed
             hash ^= byte as u64;
             hash = hash.wrapping_mul(0x100000001b3);
         }
