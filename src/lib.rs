@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! ISO image validation and boot testing framework for SigmaOS.
 //!
 //! Provides ISO integrity checks, boot sector validation, and test reporting.
