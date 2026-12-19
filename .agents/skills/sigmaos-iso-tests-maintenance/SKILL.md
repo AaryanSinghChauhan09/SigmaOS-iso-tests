@@ -1,6 +1,6 @@
 ---
 name: sigmaos-iso-tests-maintenance
-description: Maintain SigmaOS-iso-tests (system): ISO image validation and boot testing framework with integrity checks
+description: "Maintain SigmaOS-iso-tests (system): ISO image validation and boot testing framework with integrity checks"
 ---
 
 # SigmaOS-iso-tests Maintenance & Parity Skill
