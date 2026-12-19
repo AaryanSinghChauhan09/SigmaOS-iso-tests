@@ -1,47 +1,32 @@
 # SigmaOS-iso-tests Component Wiki
 
-## Overview
-SigmaOS-iso-tests provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+ISO image validation and boot testing framework with integrity checks
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-iso-tests Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-iso-tests Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-iso-tests Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-iso-tests APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-iso-tests extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-iso-tests follows a SigmaOS-iso-tests pattern:
-- **SigmaOS-iso-tests Core**: Provides SigmaOS-iso-tests support, SigmaOS-iso-tests management, and SigmaOS-iso-tests tracking
-- **Management**: Supports SigmaOS-iso-tests management, SigmaOS-iso-tests configuration, and SigmaOS-iso-tests lifecycle
-- **Tracking**: Supports SigmaOS-iso-tests status, SigmaOS-iso-tests tracking, and SigmaOS-iso-tests lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-iso-tests configurations or unsupported SigmaOS-iso-tests types
+- **Provides:** iso-validation, boot-testing, image-integrity
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-iso-tests by given configuration
-- Register a SigmaOS-iso-tests by given name
-- Get SigmaOS-iso-tests status and SigmaOS-iso-tests availability
-- Track SigmaOS-iso-tests management and SigmaOS-iso-tests tracking
-- Error types for SigmaOS-iso-tests failure scenarios or unsupported SigmaOS-iso-tests types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-iso-tests configuration
-2. **Act**: Execute the code under test (SigmaOS-iso-tests init, SigmaOS-iso-tests management)
-3. **Assert**: Verify the expected SigmaOS-iso-tests results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-iso-tests initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-iso-tests failure scenarios
-- Unit tests provided for SigmaOS-iso-tests management and configuration
-- Integration tests for full SigmaOS-iso-tests system with actual SigmaOS-iso-tests integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-iso-tests types
-- Expand SigmaOS-iso-tests capabilities (SigmaOS-iso-tests features, SigmaOS-iso-tests configurations, SigmaOS-iso-tests tracking)
-- Add lifecycle features (SigmaOS-iso-tests tracking, SigmaOS-iso-tests lifecycle, SigmaOS-iso-tests propagation)
-- Create integration tests with actual SigmaOS-iso-tests systems and SigmaOS-iso-tests integration
-- Implement SigmaOS-iso-tests persistence and SigmaOS-iso-tests state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-iso-tests-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
