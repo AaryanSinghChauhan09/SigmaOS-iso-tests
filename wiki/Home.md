@@ -4,7 +4,7 @@ ISO image validation and boot testing framework with integrity checks
 
 ## Overview
 
-`SigmaOS-iso-tests` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-iso-tests` — ISO image validation and boot testing framework with integrity checks. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
