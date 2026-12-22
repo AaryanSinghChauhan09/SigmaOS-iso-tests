@@ -4,7 +4,7 @@ ISO image validation and boot testing framework with integrity checks
 
 ## Component contract
 
-- **Provides:** iso-validation, boot-testing, image-integrity
+- **Provides:** `iso-validation`, `boot-testing`, `image-integrity`
 - **Maturity:** Implemented
 - **Language:** rust
 
