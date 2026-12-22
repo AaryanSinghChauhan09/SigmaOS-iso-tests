@@ -2,7 +2,7 @@
 name = "sigmaos-iso-tests"
 version = "0.1.0"
 edition = "2021"
-description = "ISO image validation and boot testing framework for SigmaOS"
+description = "ISO image validation and boot testing framework with integrity checks"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-iso-tests"
 
