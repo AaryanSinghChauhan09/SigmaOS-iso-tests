@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "ISO image validation and boot testing framework with integrity checks"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
